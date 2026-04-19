@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Свадебное приглашение Кайнара и Альбины — вы приглашены разделить с нами этот особенный день." />
+  <title>Kainar & Albina | Свадьба</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating petals -->
+  <div class="petals-container" id="petals"></div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="wedding_hero.png" alt="Wedding background" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-pre">вы приглашены на торжество</p>
+      <div class="monogram">K <span class="amp">&amp;</span> A</div>
+      <h1 class="hero-names">Kainar <span class="amp-names">&amp;</span> Albina</h1>
+      <div class="divider-ornament">
+        <span class="line"></span>
+        <span class="rose">🌹</span>
+        <span class="line"></span>
+      </div>
+      <p class="hero-date">12 · ИЮЛЯ · 2025</p>
+      <p class="hero-city">Алматы, Казахстан</p>
+      <a href="#details" class="scroll-btn">
+        <span>Подробнее</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- COUNTDOWN -->
+  <section class="countdown-section" id="countdown-section">
+    <div class="countdown-inner">
+      <p class="countdown-label">До свадьбы осталось</p>
+      <div class="countdown" id="countdown">
+        <div class="time-block"><span class="time-num" id="cd-days">00</span><span class="time-name">дней</span></div>
+        <div class="time-dot">·</div>
+        <div class="time-block"><span class="time-num" id="cd-hours">00</span><span class="time-name">часов</span></div>
+        <div class="time-dot">·</div>
+        <div class="time-block"><span class="time-num" id="cd-min">00</span><span class="time-name">минут</span></div>
+        <div class="time-dot">·</div>
+        <div class="time-block"><span class="time-num" id="cd-sec">00</span><span class="time-name">секунд</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR STORY -->
+  <section class="section story-section" id="story">
+    <div class="section-flower top-left">🌸</div>
+    <div class="section-flower bottom-right">🌸</div>
+    <div class="container">
+      <div class="section-head">
+        <p class="section-pre">наша история</p>
+        <h2 class="section-title">Путь к <em>одному</em></h2>
+      </div>
+      <div class="story-grid">
+        <div class="story-item reveal" id="story-1">
+          <div class="story-year">Первая встреча</div>
+          <div class="story-icon">✨</div>
+          <p class="story-text">Судьба свела нас вместе, и с этого момента наши жизни переплелись навсегда. Одна улыбка изменила всё.</p>
+        </div>
+        <div class="story-center">
+          <img src="wedding_rings.png" alt="Кольца" class="story-rings-img" />
+        </div>
+        <div class="story-item reveal" id="story-2">
+          <div class="story-year">Предложение руки</div>
+          <div class="story-icon">💍</div>
+          <p class="story-text">Он опустился на одно колено, и она сказала «Да». Тот вечер останется в наших сердцах навсегда.</p>
+        </div>
+        <div class="story-item reveal story-full" id="story-3">
+          <div class="story-year">День свадьбы</div>
+          <div class="story-icon">🌹</div>
+          <p class="story-text">И теперь мы приглашаем вас — самых дорогих людей — разделить с нами этот волшебный день и стать частью нашей истории любви.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DETAILS -->
+  <section class="section details-section" id="details">
+    <div class="details-bg">
+      <img src="wedding_flowers.png" alt="Flowers" class="details-flowers" />
+      <div class="details-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="section-head light">
+        <p class="section-pre">детали торжества</p>
+        <h2 class="section-title">Всё, что нужно знать</h2>
+      </div>
+      <div class="details-cards">
+        <div class="detail-card reveal" id="detail-1">
+          <div class="detail-icon">📅</div>
+          <h3>Дата</h3>
+          <p>12 июля 2025 года</p>
+          <p>Суббота</p>
+        </div>
+        <div class="detail-card reveal" id="detail-2">
+          <div class="detail-icon">⏰</div>
+          <h3>Время</h3>
+          <p>Церемония: 15:00</p>
+          <p>Банкет: 17:00</p>
+        </div>
+        <div class="detail-card reveal" id="detail-3">
+          <div class="detail-icon">📍</div>
+          <h3>Место</h3>
+          <p>Банкетный зал</p>
+          <p>«Панорама», Алматы</p>
+        </div>
+        <div class="detail-card reveal" id="detail-4">
+          <div class="detail-icon">👗</div>
+          <h3>Дресс-код</h3>
+          <p>Торжественный</p>
+          <p>Цвет: пудра & беж</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RSVP / TELEGRAM -->
+  <section class="section rsvp-section" id="rsvp">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-pre">подтвердите присутствие</p>
+        <h2 class="section-title">Мы вас ждём! <em>💌</em></h2>
+      </div>
+      <div class="rsvp-content">
+        <p class="rsvp-text">Пожалуйста, подтвердите своё присутствие до <strong>1 июля 2025</strong> года. Напишите нам в Telegram — мы с нетерпением вас ждём!</p>
+        <div class="rsvp-btns">
+          <a href="https://t.me/Kainar_wedding" target="_blank" class="rsvp-btn tg-btn" id="rsvp-tg-btn">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248l-2.02 9.52c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.883.701z"/></svg>
+            Написать в Telegram
+          </a>
+        </div>
+        <p class="rsvp-note">или найдите нас <strong>@Kainar_wedding</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-ornament">🌸 &nbsp; K &amp; A &nbsp; 🌸</div>
+    <p class="footer-quote">«Любовь терпелива, любовь добра... она всему надеется, всё переносит»</p>
+    <p class="footer-date">12 · 07 · 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
